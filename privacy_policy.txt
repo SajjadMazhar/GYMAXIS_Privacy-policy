@@ -1,0 +1,113 @@
+PRIVACY POLICY FOR GYMAXIS
+
+DRAFT — replace every [bracketed] placeholder below (company/legal name,
+country, contact email if different from the default used here), have it
+reviewed (ideally by a lawyer, or at minimum by you) before treating it as
+final, then host the final version at a public URL and paste that URL into
+Play Console's "Privacy policy" field. Play Store will not let you publish
+without one.
+
+Last updated: 2026-07-15
+
+WHO WE ARE
+
+GYMAXIS ("we", "us", "the App") is a gym management application operated by
+[your company / legal name], based in [country]. This policy explains what
+information the App collects, why, and how it's used.
+
+Contact: sajjadmazharjr@gmail.com (replace with your preferred support
+email if different)
+
+INFORMATION WE COLLECT
+
+Account information — name, email address, phone number, gender, password
+(stored as a salted hash, never in plain text), and profile picture, when
+you register directly, via Google Sign-In, or via WhatsApp OTP.
+
+Gym/shop information — for gym owners: gym name, address, logo, cover
+image, and business contact details.
+
+Membership & operational data — attendance/check-in records, workout and
+diet plans assigned to you, subscription and membership plan details,
+notifications, and (for gym owners/admins) financial ledger entries,
+expenses, and shop product/order records.
+
+Payment information — subscription and purchase payments are processed by
+Razorpay (razorpay.com); we do not store your card, UPI, or bank account
+details ourselves. We retain a record of the transaction (amount, date,
+status) for accounting purposes.
+
+Communications data — if you use WhatsApp-based sign-in, your phone number
+is used to send a one-time verification code via the Meta WhatsApp Cloud
+API. If you use Google Sign-In, we receive your name, email, and profile
+picture from Google as permitted by your Google account settings.
+
+Push notification token — a Firebase Cloud Messaging device token, used
+solely to deliver in-app notifications (e.g. attendance reminders, broadcast
+messages from your gym).
+
+Files you upload — profile pictures, gym logos, and gym cover images are
+stored in our cloud storage (AWS S3) and served back to the app.
+
+HOW WE USE THIS INFORMATION
+
+- To create and manage your account and gym membership
+- To let gym owners manage members, attendance, trainers, plans, and finances
+- To process payments and subscriptions
+- To send verification codes (WhatsApp OTP) and account-related push
+  notifications
+- To provide customer support
+
+We do not sell your personal information to third parties.
+
+THIRD-PARTY SERVICES
+
+Google Sign-In / Firebase (Google) — Authentication, push notifications.
+Data shared: name, email, profile picture, device push token.
+
+Meta WhatsApp Cloud API — OTP delivery.
+Data shared: phone number, verification code.
+
+Razorpay — Payment processing.
+Data shared: payment amount, purchase details.
+
+AWS S3 — File storage.
+Data shared: uploaded images (profile pictures, gym logos/covers).
+
+Each of these providers has its own privacy policy governing how they
+handle data on our behalf.
+
+DATA RETENTION
+
+We retain account and operational data for as long as your account is
+active, and as needed to comply with legal, accounting, or regulatory
+obligations after that. You can request deletion of your account and
+associated personal data by contacting the email above.
+
+YOUR RIGHTS
+
+Depending on your location, you may have the right to access, correct, or
+delete your personal data, or to object to certain processing. Contact the
+email above to exercise these rights.
+
+CHILDREN'S PRIVACY
+
+The App is not directed at children under 13 (or the minimum age required
+by your local law). We do not knowingly collect personal information from
+children.
+
+SECURITY
+
+We use industry-standard measures (password hashing, HTTPS-only network
+traffic, access-controlled cloud storage) to protect your data. No method
+of transmission or storage is 100% secure.
+
+CHANGES TO THIS POLICY
+
+We may update this policy from time to time. Material changes will be
+reflected by updating the "Last updated" date above.
+
+CONTACT US
+
+sajjadmazharjr@gmail.com
+Official.mahatab21@gmail.com
